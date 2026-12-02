@@ -10,5 +10,5 @@ spec:
     repository:
       url: https://github.com/reachaashi/contract-risk
       branch: main
-      commit: 87da1578eae300f4cec3e3a32ff7ce5c513e641a
+      commit: 74a0354664d74377d2c1cb5136726552d2e09007
       subfolder: skills/portfolio-rollup
